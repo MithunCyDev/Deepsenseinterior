@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Deepsense Interior",
+  name: "Deepsense Interior Firm",
   shortName: "Deepsense",
   tagline: "Thoughtful interiors for modern Bangladeshi living",
   description:
@@ -60,4 +60,12 @@ export const stats = [
   { value: "8", label: "Years of practice" },
   { value: "95+", label: "Happy clients" },
   { value: "3", label: "Cities served" },
+] as const;
+
+/** Calm credibility line for the homepage — not a flashy stat dashboard. */
+export const trustSignals = [
+  { label: "8 years", detail: "of practice" },
+  { label: "120+", detail: "projects delivered" },
+  { label: "Kishoreganj", detail: "studio base" },
+  { label: "WhatsApp", detail: "free consult", href: siteConfig.whatsapp },
 ] as const;

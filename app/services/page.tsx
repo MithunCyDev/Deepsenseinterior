@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { siteConfig } from "@/lib/constants";
 import { services } from "@/lib/data/services";
+import { siteImages } from "@/lib/data/site-images";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -15,11 +16,8 @@ export default function ServicesPage() {
     <>
       <PageBanner
         title="Our Services"
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Services" },
-        ]}
-        image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80"
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
+        image={siteImages.banners.services}
       />
       <ServicesGrid services={services} showHeader={false} />
       <CtaBand

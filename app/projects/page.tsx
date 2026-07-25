@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { ProjectGrid } from "@/components/sections/ProjectGrid";
 import { siteConfig } from "@/lib/constants";
 import { projects } from "@/lib/data/projects";
+import { siteImages } from "@/lib/data/site-images";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -16,7 +17,7 @@ export default function ProjectsPage() {
       <PageBanner
         title="Our Projects"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Projects" }]}
-        image="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=2000&q=80"
+        image={siteImages.banners.projects}
       />
       <ProjectGrid projects={projects} showHeader={false} enableFilter />
       <CtaBand />

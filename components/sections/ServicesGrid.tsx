@@ -7,12 +7,15 @@ type ServicesGridProps = {
   services: Service[];
   showHeader?: boolean;
   limit?: number;
+  /** Shorter homepage intro; omit for the full services page. */
+  compactHeader?: boolean;
 };
 
 export function ServicesGrid({
   services,
   showHeader = true,
   limit,
+  compactHeader = false,
 }: ServicesGridProps) {
   const items = limit ? services.slice(0, limit) : services;
 
@@ -28,8 +31,9 @@ export function ServicesGrid({
               Spaces planned with intention
             </h2>
             <p className="mt-4 text-muted">
-              From first consultation to handover, we cover residential, commercial, and
-              workplace interiors across Bangladesh.
+              {compactHeader
+                ? "Residential, commercial, and workplace interiors—from brief to handover."
+                : "From first consultation to handover, we cover residential, commercial, and workplace interiors across Bangladesh."}
             </p>
           </div>
         ) : null}

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { siteConfig } from "@/lib/constants";
+import { siteImages } from "@/lib/data/site-images";
 import { teamMembers, values } from "@/lib/data/team";
 
 export const metadata: Metadata = {
@@ -16,7 +17,7 @@ export default function AboutPage() {
       <PageBanner
         title="About Us"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
-        image="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=2000&q=80"
+        image={siteImages.banners.about}
       />
 
       <section className="bg-stone">
@@ -42,7 +43,7 @@ export default function AboutPage() {
           </div>
           <div className="relative aspect-[4/5] overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80"
+              src={siteImages.aboutStory}
               alt="Interior designer reviewing material samples"
               fill
               className="object-cover"

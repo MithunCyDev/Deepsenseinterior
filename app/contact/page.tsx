@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { siteConfig } from "@/lib/constants";
+import { siteImages } from "@/lib/data/site-images";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -14,7 +15,7 @@ export default function ContactPage() {
       <PageBanner
         title="Contact Us"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
-        image="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2000&q=80"
+        image={siteImages.banners.contact}
       />
 
       <section className="bg-stone">

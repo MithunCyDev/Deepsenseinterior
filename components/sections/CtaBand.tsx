@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ui/ButtonLink";
+import { siteImages } from "@/lib/data/site-images";
 
 type CtaBandProps = {
   title?: string;
@@ -13,10 +14,7 @@ export function CtaBand({
     <section className="relative overflow-hidden bg-stone-muted">
       <div
         className="absolute inset-0 bg-cover bg-center opacity-20"
-        style={{
-          backgroundImage:
-            "url(https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80)",
-        }}
+        style={{ backgroundImage: `url(${siteImages.cta})` }}
         aria-hidden
       />
       <div className="relative mx-auto max-w-6xl px-6 py-20 text-center md:py-24">

@@ -1,3 +1,8 @@
+/**
+ * Project media currently uses demo Unsplash URLs.
+ * Later: replace `cover` / `gallery` with `/images/projects/...` paths.
+ */
+
 export type ProjectCategory =
   | "Residential"
   | "Commercial"
@@ -36,7 +41,12 @@ export const projects: Project[] = [
     summary: "A soft, light-filled flat designed for a growing family.",
     brief:
       "The clients wanted a calm home that still felt welcoming for guests. We opened the living–dining axis, added deep storage along a gallery wall, and chose breathable textiles suited to Dhaka’s humidity.",
-    materials: ["Oak veneer", "Limewash paint", "Terrazzo accents", "Linen textiles"],
+    materials: [
+      "Oak veneer",
+      "Limewash paint",
+      "Terrazzo accents",
+      "Linen textiles",
+    ],
     cover:
       "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=80",
     gallery: [
@@ -71,7 +81,8 @@ export const projects: Project[] = [
     category: "Commercial",
     location: "Agrabad, Chattogram",
     year: "2025",
-    summary: "A material-led showroom that guides customers through product stories.",
+    summary:
+      "A material-led showroom that guides customers through product stories.",
     brief:
       "Circulation islands and feature lighting help visitors compare finishes while staff retain clear sightlines across the floor.",
     materials: ["Polished concrete", "Brushed brass", "Acoustic felt panels"],

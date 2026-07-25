@@ -103,7 +103,7 @@ export function Footer() {
               rel="noopener noreferrer"
               className="transition hover:text-white"
             >
-              Developed by OroraSoft
+              Developed by OroraSoft Limited
             </a>
           </p>
         </div>

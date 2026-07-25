@@ -92,7 +92,20 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
-          <p>Serving {siteConfig.serviceAreas.join(" · ")}</p>
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Serving {siteConfig.serviceAreas.join(" · ")}</span>
+            <span className="hidden text-white/25 sm:inline" aria-hidden>
+              ·
+            </span>
+            <a
+              href="https://www.ororasoft.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition hover:text-white"
+            >
+              Developed by OroraSoft
+            </a>
+          </p>
         </div>
       </div>
     </footer>
